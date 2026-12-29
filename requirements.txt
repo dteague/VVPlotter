@@ -1,4 +1,4 @@
-uproot==3.11.6
+uproot==5.7.5
 uproot_methods
 sphinx==1.8.1
 numpy
